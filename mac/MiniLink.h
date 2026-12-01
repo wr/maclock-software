@@ -2,7 +2,8 @@
  * MiniLink.h - talking to the Mini from Mac OS
  *
  * The Mini answers on the Mac's modem port, the same way on both builds: the
- * ESP32's firmware answers itself (main/serial_esp32.cpp), and on the Pi
+ * ESP32's firmware answers itself (main/serial_esp32.cpp in
+ * github.com/wr/macintosh-mini-esp32), and on the Pi
  * Basilisk II or SheepShaver runs a small program on the port (the Pi
  * build's mini-link, set as "seriala |/usr/local/bin/mini-link"). Shared by
  * Maclock Status and Maclock Setup; each includes it once.

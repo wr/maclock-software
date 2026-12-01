@@ -18,4 +18,4 @@ docker run --rm --platform linux/amd64 -v "$PWD":/work -w /work/build ghcr.io/au
 	$T/m68k-apple-macos-gcc $CFLAGS ../MiniPanel/MiniPanel.c -o MiniPanel.code.bin -Wl,--gc-sections
 	$T/Rez -I$R ../MiniPanel/MiniPanel.r --copy MiniPanel.code.bin -o "Maclock Setup.bin" -t APPC -c MMcp
 ' 2>&1 | { grep -v "^Using multiversal" || true; }
-python3 ../tools/make_sit.py build/Maclock.sit ReadMe.txt "build/Maclock Status.bin" "build/Maclock Setup.bin"
+python3 make_sit.py build/Maclock.sit ReadMe.txt "build/Maclock Status.bin" "build/Maclock Setup.bin"

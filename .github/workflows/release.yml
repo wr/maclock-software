@@ -1,0 +1,30 @@
+# A version tag (v1.0.0) builds the Mac OS software and publishes it as
+# Maclock.sit on a GitHub release.
+#
+# SPDX-License-Identifier: GPL-2.0-or-later
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        shell: bash
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          mac/build.sh
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" \
+            --notes "Maclock.sit is the Mac OS software for the Macintosh Mini: a menu bar item and a control panel, for Mac OS 8 or later. Its Read Me says how to install it." \
+            mac/build/Maclock.sit

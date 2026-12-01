@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pack the Mac OS software and its Read Me into a StuffIt archive.
 
-    python3 tools/make_sit.py OUT.sit README.txt FILE.bin...
+    python3 mac/make_sit.py OUT.sit README.txt FILE.bin...
 
 Each FILE.bin is a MacBinary file, as Rez writes them (mac/build.sh); the
 Read Me (UTF-8 text, after its SPDX line) becomes a SimpleText document. The archive is StuffIt's

@@ -1,0 +1,16 @@
+__pycache__/
+.DS_Store
+
+# Mac OS software build (mac/build.sh)
+mac/build/
+
+# Disk image build (disk-image/): venv, downloaded sources, outputs
+disk-image/.venv/
+disk-image/.cache/
+disk-image/out/
+
+# Apple's files never belong here
+*.ROM
+*.hda
+*.dsk
+*.iso

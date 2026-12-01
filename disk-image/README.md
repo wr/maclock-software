@@ -2,8 +2,7 @@
 
 How the clean Mac OS 8.1 image is built: a known-working install for Basilisk II as a Quadra
 (`modelid 14`), with the AppleTalk ImageWriter driver, After Dark, a browser and a few utilities.
-Nothing on it is specific to the Macintosh Mini, the Pi or AirWriter. The design is in
-[`docs/superpowers/specs/2026-10-20-system-8-1-disk-image-design.md`](../docs/superpowers/specs/2026-10-20-system-8-1-disk-image-design.md).
+Nothing on it is specific to the Macintosh Mini, the Pi or AirWriter.
 
 The image itself is never committed: it's built from pinned downloads and published on the
 Internet Archive.
@@ -161,7 +160,7 @@ After Dark: [after-dark.md](after-dark.md) has each module's result and the hour
 ## 5. Package and publish
 
 Each version is named by year and month (with `.1`, `.2`… for another in the same month) and
-gets a new file, so a checksum pinned in `setup.sh` never goes stale. `upload.py` refuses to
+gets a new file, so a checksum an installer has pinned never goes stale. `upload.py` refuses to
 replace a file that's already on the archive.
 
 ```bash
@@ -175,3 +174,6 @@ the title and description in `ia-metadata.toml` (and refreshes them on an existi
 needs the `ia` tool
 (`brew install internetarchive`), signed in once with `ia configure`. Then download the zip from
 `https://archive.org/download/macos-8.1-basilisk-ii/` and check its SHA-256 matches.
+
+Last, pin the new version in both builds, which each offer the disk to owners: `DISK_DL_*` in
+`setup.sh` (github.com/wr/macintosh-mini) and `downloads.h` (github.com/wr/macintosh-mini-esp32).

@@ -10,4 +10,4 @@ To install, drag Maclock Status and Maclock Setup onto your System Folder icon, 
 
 To update, do the same, and replace the old ones when asked.
 
-Free software under the GNU GPL. Source code and help: github.com/wr/macintosh-mini-esp32
+Free software under the GNU GPL. Source code and help: github.com/wr/maclock-software
