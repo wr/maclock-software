@@ -22,11 +22,12 @@ Finder: no setup assistant, no registration screens.
 <li>The AppleTalk ImageWriter driver, so the Chooser can find an AppleTalk ImageWriter on your network</li>
 <li>After Dark 2.0 with More After Dark: a random module every 5 minutes after 5 minutes idle, sound off</li>
 <li>Big Maclock, RetroTheory's full-screen desk clock, and its After Dark module (MIT licence, included)</li>
+<li>Maclock Status and Maclock Setup 1.0.0, the Macintosh Mini's menu bar item and control panel (GPL); on any other Mac they do nothing</li>
 </ul>
 
 <b>Settings</b>: TCP/IP on Ethernet with DHCP, AppleTalk on Ethernet, computer name
-"Macintosh", File Sharing off, no printer chosen. Desktop aliases for iCab, SimpleText,
-MR Browser and Big Maclock.
+"Macintosh", File Sharing off, no printer chosen. Desktop aliases for iCab, SimpleText
+and MR Browser.
 
 <b>Known-working Basilisk II settings</b>: modelid 14 (Quadra), 128 MB RAM, 640×480 at 8-bit or
 16-bit colour, ether slirp. Seven After Dark modules need 256 colours and sit out their turn

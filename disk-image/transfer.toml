@@ -52,6 +52,11 @@ pick = ["BigMaclock"]
 dest = "After Dark:After Dark Files"
 
 [[item]]
+source = "maclock"
+pick = ["Maclock Status", "Maclock Setup"]
+dest = "Maclock"
+
+[[item]]
 source = "icab-68k"
 pick = ["iCab", "Plug-ins"]
 dest = "Internet:iCab"

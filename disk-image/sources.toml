@@ -51,6 +51,16 @@ url = "https://github.com/retrotheory/BigMaclockAD/releases/download/Release/Big
 sha256 = "89ba214dd86dceca1f0f8c8b4a4df544f1ae0d192bce0a23572fd52b6da3c100"
 note = "github.com/retrotheory/BigMaclockAD release: the After Dark module 'BigMaclock' (ADgm/ADrk), MacBinary."
 
+# The Macintosh Mini's own software, built from mac/ in this repo (GPL-2.0-or-later). On a Mac
+# that isn't a Mini it does nothing.
+
+[[source]]
+id = "maclock"
+file = "Maclock-1.0.0.sit"
+url = "https://github.com/wr/maclock-software/releases/download/v1.0.0/Maclock.sit"
+sha256 = "a08bb33bc50e1ebfdbd88311c646c639598dc6320a4b077596bedafbae0e3041"
+note = "github.com/wr/maclock-software release v1.0.0: 'Maclock Status' (INIT/MMin), 'Maclock Setup' (APPC/MMcp) and 'Read Me'. While the repo is private: gh release download v1.0.0 -R wr/maclock-software -O .cache/Maclock-1.0.0.sit"
+
 [[source]]
 id = "icab-68k"
 file = "iCab_Pre2.99b_English_68k.sit"

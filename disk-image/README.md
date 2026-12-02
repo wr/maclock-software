@@ -2,7 +2,8 @@
 
 How the clean Mac OS 8.1 image is built: a known-working install for Basilisk II as a Quadra
 (`modelid 14`), with the AppleTalk ImageWriter driver, After Dark, a browser and a few utilities.
-Nothing on it is specific to the Macintosh Mini, the Pi or AirWriter.
+It also carries the Macintosh Mini's own software (`mac/` in this repo), which does nothing on a
+Mac that isn't a Mini. Nothing else on it is specific to the Mini, the Pi or AirWriter.
 
 The image itself is never committed: it's built from pinned downloads and published on the
 Internet Archive.
@@ -85,6 +86,8 @@ ramsize 134217728
    - The `Big Maclock` folder into Macintosh HD's `Applications`, and
      `After Dark:After Dark Files:BigMaclock` (its After Dark module) into
      `System Folder:Control Panels:After Dark Files` if it isn't there already.
+   - `Maclock:Maclock Status` and `Maclock:Maclock Setup` onto the System Folder icon; say OK when
+     Mac OS offers to put them in Extensions and Control Panels.
    - `Fallback` holds Internet Explorer 4.01, used only if iCab stops working.
 
    Restart.
@@ -102,11 +105,10 @@ ramsize 134217728
    Untick File ▸ Offline Mode, then quit iCab.
 8. **Desktop**: Command-Option-drag iCab, `Applications:SimpleText` and
    `Internet:MR Browser 68K v0.39` to the desktop to make aliases; rename the last one
-   `MR Browser`, and `Applications:Big Maclock:BigMaclock`. Throw away the Mac OS Info Center alias
-   the installer left. Line up SimpleText, iCab, MR Browser and BigMaclock in the right-hand column
-   under the disks.
+   `MR Browser`. Throw away the Mac OS Info Center alias the installer left. Line up SimpleText,
+   iCab and MR Browser in the right-hand column under the disks.
 
-   Open BigMaclock, move the mouse to the top of the screen for its menu bar, and in
+   Open `Applications:Big Maclock:BigMaclock`, move the mouse to the top of the screen for its menu bar, and in
    Apple ▸ Preferences choose **12 Hour** and **MM.DD**; quit with Q. It keeps these in
    `BigMaclock Prefs` beside the app.
 9. **Wells's preferences**:
@@ -154,7 +156,8 @@ Then boot a throwaway copy of the disk, since using the apps leaves caches, rece
 chosen printer behind. At 16-bit and 8-bit colour: no dialogs at startup; iCab opens the start
 page, and 68k.news and FrogFind load; MR Browser connects and downloads a file, and StuffIt
 Expander opens it; Disk Copy mounts an `.img`; the Chooser's AppleTalk ImageWriter lists your
-printer and a page prints.
+printer and a page prints. Maclock Setup opens and says the Mini isn't answering (on a Mini, it
+shows the settings and the menu bar shows Wi-Fi and battery).
 After Dark: [after-dark.md](after-dark.md) has each module's result and the hour-long soak.
 
 ## 5. Package and publish
@@ -164,8 +167,8 @@ gets a new file, so a checksum an installer has pinned never goes stale. `upload
 replace a file that's already on the archive.
 
 ```bash
-./package.sh out/macos-8.1.hda 2026.10.1
-cd out && ../.venv/bin/python ../upload.py macos-8.1-basilisk-ii-2026.10.1.zip
+./package.sh out/macos-8.1.hda 2026.12
+cd out && ../.venv/bin/python ../upload.py macos-8.1-basilisk-ii-2026.12.zip
 ```
 
 `package.sh` writes `out/macos-8.1-basilisk-ii-<version>.zip`, holding the image under that name,
