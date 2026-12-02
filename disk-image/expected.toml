@@ -20,6 +20,8 @@ required = [
   "Applications:Big Maclock:BigMaclock",
   "Applications:Big Maclock:Big Maclock License",
   "System Folder:Control Panels:After Dark Files:BigMaclock",
+  "System Folder:Extensions:Maclock Status",
+  "System Folder:Control Panels:Maclock Setup",
 ]
 
 # Its chosen printer must be blank: each AirWriter has its own name, so the user picks it once.
@@ -51,8 +53,4 @@ alias = true
 
 [[desktop]]
 name = "MR Browser"
-alias = true
-
-[[desktop]]
-name = "BigMaclock"
 alias = true
