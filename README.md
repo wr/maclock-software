@@ -15,6 +15,12 @@ Download `Maclock.sit` from the [latest release](https://github.com/wr/maclock-s
 open it on the Mini with StuffIt Expander, and follow its Read Me. On a Mac that isn't a Macintosh
 Mini it does nothing.
 
+## Get help
+
+Ask in the help forum on [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k) and pick the
+Macintosh Mini tag, where other builders can help too. Found a bug or want a feature? Open a
+[GitHub issue](https://github.com/wr/maclock-software/issues).
+
 ## Build it
 
 ```sh
